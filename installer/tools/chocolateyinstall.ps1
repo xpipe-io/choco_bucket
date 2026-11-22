@@ -3,11 +3,11 @@ $toolsDir   = "$(Split-Path -Parent $MyInvocation.MyCommand.Definition)"
 $packageArgs = @{
   packageName   = 'xpipe'
   fileType      = 'msi'
-  url           = 'https://github.com/xpipe-io/xpipe/releases/download/24.12/xpipe-installer-windows-x86_64.msi'
+  url           = 'https://github.com/xpipe-io/xpipe/releases/download/24.13/xpipe-installer-windows-x86_64.msi'
   silentArgs    = "/quiet"
   validExitCodes= @(0)
   softwareName  = 'xpipe*'
-  checksum      = '956b3ee92383b707b9fe62f5d206287336eacd2b8e3cfb6aea76c9cd8785e2f7'
+  checksum      = '72097671886cffb7c755eeeb3d40efd36108946369a419808a30d7aff984c98f'
   checksumType  = 'sha256'
 }
 
